@@ -1,5 +1,7 @@
 package com.max.trocatela
 
+import android.app.ListActivity
+import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import android.widget.EditText
@@ -31,10 +33,15 @@ class LancamentoActivity : AppCompatActivity() {
 
     fun btConfirmarOnClick(view: View) {
 
+        val intent = Intent(this, ConfirmarActivity::class.java)
+        intent.putExtra("Cod", etCod.text.toString())
+        intent.putExtra("Qtd", etQtd.text.toString())
+        intent.putExtra("Valor", etValor.text.toString())
 
+
+        startActivity(intent)
     }
     fun btListarOnClick(view: View) {
-
 
     }
 }
