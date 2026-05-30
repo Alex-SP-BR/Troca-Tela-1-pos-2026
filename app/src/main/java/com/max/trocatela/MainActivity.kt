@@ -1,5 +1,6 @@
 package com.max.trocatela
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import androidx.activity.enableEdgeToEdge
@@ -17,9 +18,12 @@ class MainActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
+
     }
 
     fun btLamçamentoOnClik(view: View) {
 
+        val intent = Intent(this, LancamentoActivity::class.java)
+        startActivity(intent)
     }
 }
